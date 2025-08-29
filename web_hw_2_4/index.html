@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    div div p { /* 공백은 저 밑에 오는 자식들에게 전부 적용*/
+      color: blue;
+    }
+    div > p { /* > 는 직계 자손에만 적용 */
+      color: crimson;
+    }
+
+  </style>
+</head>
+<body>
+  <div>
+    <p>자식</p>
+    <div>
+      <p>손자</p>
+    </div>
+    <p>자식</p>
+  </div>
+</body>
+</html>
